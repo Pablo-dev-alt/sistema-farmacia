@@ -1,0 +1,659 @@
+$primary: #3498db;
+
+body {
+  background: #f4f6f9;
+  font-family: Arial;
+
+  .login-container {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+    h2 {
+      text-align: center;
+    }
+
+    input {
+      width: 100%;
+      margin: 10px 0;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: $primary;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+
+      &:hover {
+        background: darken($primary, 10%);
+      }
+    }
+  }
+}
+
+
+$primary: #3498db;
+$success: #2ecc71;
+$danger: #e74c3c;
+$bg: #f4f6f9;
+
+body {
+  background: $bg;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 20px;
+}
+
+// Título
+.title {
+  margin-bottom: 20px;
+}
+
+// Botones
+.btn {
+  padding: 8px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  margin-right: 5px;
+  display: inline-block;
+
+  &.btn-primary {
+    background: $primary;
+  }
+
+  &.btn-edit {
+    background: $success;
+  }
+
+  &.btn-delete {
+    background: $danger;
+  }
+
+  &:hover {
+    opacity: 0.85;
+  }
+}
+
+// Barra superior
+.top-bar {
+  margin-bottom: 15px;
+}
+
+// Tabla
+.table-container {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+
+  thead {
+    background: $primary;
+    color: white;
+  }
+
+  th, td {
+    padding: 12px;
+    text-align: left;
+  }
+
+  tbody tr {
+    border-bottom: 1px solid #eee;
+
+    &:hover {
+      background: #f9f9f9;
+    }
+  }
+}
+
+// Mensaje vacío
+.empty {
+  background: #fff3cd;
+  padding: 10px;
+  border-radius: 5px;
+  color: #856404;
+}
+
+// Dashboard modernizado
+.dashboard-page {
+  background: linear-gradient(135deg, #edf3f8 0%, #eaf1fb 100%);
+  min-height: 100vh;
+}
+
+.dashboard-container {
+  padding: 2rem;
+  margin: 0 auto;
+  max-width: 1200px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 18px;
+  box-shadow: 0 16px 40px rgba(24, 61, 98, 0.12);
+}
+
+.subtitle {
+  color: #5a7286;
+  margin-top: 6px;
+  font-size: 0.95rem;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.stat-card {
+  padding: 1.25rem;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 4px 20px rgba(17, 45, 77, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 28px rgba(17, 45, 77, 0.16);
+}
+
+.stat-card h2 {
+  font-size: 1rem;
+  color: #4f6e8f;
+  margin-bottom: 0.35rem;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin: 0.2rem 0;
+}
+
+.stat-meta {
+  font-size: 0.86rem;
+  color: #7a8b9d;
+}
+
+.info-box {
+  margin-top: 1.8rem;
+  background: #eef6ff;
+  border-left: 4px solid #3498db;
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+}
+
+.info-box h3 {
+  margin-bottom: 0.5rem;
+  color: #2a4365;
+}
+
+.user-actions {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.btn-outline {
+  border: 1px solid #3498db;
+  background: transparent;
+  color: #3498db;
+}
+
+.btn-outline:hover {
+  color: white;
+  background: #3498db;
+}
+
+// Badge para notificaciones
+.badge {
+  background: #e74c3c;
+  color: white;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.4rem;
+  border-radius: 10px;
+  margin-left: 0.5rem;
+  font-weight: 600;
+}
+
+// Estilo para Punto de Venta
+.ventas-page {
+  background: linear-gradient(135deg, #f2f7fb 0%, #e9f1f9 100%);
+}
+
+.ventas-container {
+  margin-top: 24px;
+  padding: 1.4rem 1.8rem;
+}
+
+.venta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+@media (max-width: 980px) {
+  .venta-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.panel {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 8px 20px rgba(20, 60, 100, 0.07);
+}
+
+.panel-left {
+  min-height: 560px;
+}
+
+.search-box {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border: 1px solid #d5e0eb;
+  border-radius: 8px;
+  transition: border-color $transition-fast, box-shadow $transition-fast;
+}
+
+.search-box:focus {
+  border-color: $primary;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.16);
+  outline: none;
+}
+
+.product-list {
+  max-height: 480px;
+  overflow-y: auto;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.product-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 0.72rem 0.9rem;
+  border: 1px solid #dce8f4;
+  border-radius: 8px;
+  background: #fcfdff;
+  color: #2c3e50;
+  text-align: left;
+  cursor: pointer;
+  transition: transform $transition-normal, box-shadow $transition-normal, border-color $transition-normal;
+}
+
+.product-item:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(17, 45, 77, 0.1);
+  border-color: $primary;
+}
+
+.cart-list {
+  min-height: 240px;
+  max-height: 420px;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+  padding-left: 1rem;
+  border: 1px solid #dce8f4;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.cart-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 0.8rem;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+// Estilos del carrito
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  gap: 10px;
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-controls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.item-controls button {
+  background: none;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 5px 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.item-controls button:hover {
+  background: #f0f0f0;
+}
+
+// Resumen de estadísticas
+.stat-summary {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.stat-summary .stat-card {
+  text-align: center;
+  min-width: 200px;
+}
+
+// ============================================================================
+// SIDEBAR NAVIGATION
+// ============================================================================
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 280px;
+  height: 100vh;
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  color: white;
+  transition: width 0.3s ease;
+  z-index: 1000;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+
+  &.collapsed {
+    width: 70px;
+
+    .sidebar-header h2,
+    .user-info,
+    .menu-item span,
+    .badge {
+      display: none;
+    }
+
+    .sidebar-user {
+      justify-content: center;
+    }
+
+    .menu-item a {
+      justify-content: center;
+      padding: 15px;
+    }
+  }
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+  h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+
+    i {
+      margin-right: 10px;
+      color: #3498db;
+    }
+  }
+}
+
+.sidebar-toggle {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 5px;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+  }
+}
+
+.sidebar-user {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  gap: 15px;
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  background: #3498db;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.user-info {
+  flex: 1;
+
+  .user-name {
+    display: block;
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+
+  .user-role {
+    display: block;
+    font-size: 0.8rem;
+    opacity: 0.8;
+  }
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0 0;
+}
+
+.menu-item {
+  margin-bottom: 5px;
+
+  &.active a {
+    background: rgba(52, 152, 219, 0.2);
+    border-right: 3px solid #3498db;
+  }
+
+  a {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    position: relative;
+
+    i {
+      width: 20px;
+      margin-right: 15px;
+      font-size: 1.1rem;
+    }
+
+    span {
+      flex: 1;
+    }
+
+    .badge {
+      background: #e74c3c;
+      color: white;
+      font-size: 0.7rem;
+      padding: 2px 6px;
+      border-radius: 10px;
+      font-weight: 600;
+    }
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.1);
+      transform: translateX(5px);
+    }
+  }
+}
+
+// ============================================================================
+// MAIN CONTENT
+// ============================================================================
+.main-content {
+  margin-left: 280px;
+  transition: margin-left 0.3s ease;
+  min-height: 100vh;
+  background: #f8f9fa;
+
+  &.expanded {
+    margin-left: 70px;
+  }
+}
+
+.content-wrapper {
+  padding: 30px;
+  max-width: 100%;
+}
+
+// ============================================================================
+// RESPONSIVE DESIGN
+// ============================================================================
+@media (max-width: 768px) {
+  .sidebar {
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+
+    &.collapsed {
+      transform: translateX(0);
+      width: 70px;
+    }
+  }
+
+  .main-content {
+    margin-left: 0;
+
+    &.expanded {
+      margin-left: 0;
+    }
+  }
+
+  .sidebar-toggle {
+    display: block;
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 1001;
+    background: #2c3e50;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  }
+}
+
+// Modal de confirmación
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+  background-color: white;
+  margin: 15% auto;
+  padding: 20px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+// Estilos del carrito
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  gap: 10px;
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-controls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.item-controls button {
+  background: none;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 5px 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.item-controls button:hover {
+  background: #f0f0f0;
+}
+
+// Resumen de estadísticas
+.stat-summary {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.stat-summary .stat-card {
+  text-align: center;
+  min-width: 200px;
+}
+
